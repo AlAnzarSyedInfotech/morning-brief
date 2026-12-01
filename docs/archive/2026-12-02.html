@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief: Wednesday, 2 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root {
+  --paper: #FBFAF7; --ink: #16181D; --muted: #4A4F58; --body: #3B3F47;
+  --rule: #D9D6CE; --tint: #EFEDE6; --accent: #1F4E8C; --amber: #7A4F00;
+  --serif: "Source Serif 4", Georgia, serif;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+a { color: var(--ink); text-decoration: none; }
+a:hover { color: var(--accent); text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 32px 24px 56px; display: flex; flex-direction: column; gap: 32px; }
+.dateline { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--muted); }
+.bar { height: 3px; background: var(--accent); margin: 16px 0; }
+h1.mast { margin: 0; text-align: center; font-family: var(--serif); font-weight: 700; font-size: clamp(40px, 7vw, 64px); line-height: 1.05; }
+.tagline { margin: 12px 0 16px; text-align: center; font-size: 15px; color: var(--muted); }
+.navrow { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.navrow nav { display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; font-weight: 600; }
+.legend { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); }
+.g { display: inline-block; padding: 1px 7px; border-radius: 4px; font-weight: 600; font-size: 12px; line-height: 18px; }
+.gA { background: var(--ink); color: #fff; border: 1px solid var(--ink); }
+.gB { border: 1px solid var(--ink); color: var(--ink); }
+.gC { border: 1px dashed var(--amber); color: var(--amber); }
+.tag { border: 1px solid #8C887E; padding: 0 6px; border-radius: 4px; font-size: 12px; }
+.columns { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
+main { flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 40px; }
+.sidecol { flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+aside { display: flex; flex-direction: column; gap: 20px; padding: 24px; background: var(--tint); border-radius: 8px; }
+.mk h3 { margin: 0 0 6px; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.mk table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.mk th { text-align: left; font-weight: 600; font-size: 12px; color: var(--muted); padding: 4px 0; border-bottom: 1px solid #CFCBC0; }
+.mk td { padding: 5px 0; border-bottom: 1px solid #E2DED4; }
+.mk th.r, .mk td.r { text-align: right; padding-left: 12px; white-space: nowrap; }
+.mk .src { margin: 6px 0 0; font-size: 12px; color: var(--muted); }
+.mk .src a { color: var(--muted); text-decoration: underline; }
+.mk .big { font-size: 17px; font-weight: 600; font-family: var(--serif); }
+.up { color: #1B6E3A; }
+.down { color: #A1251B; }
+.mk-sub { display: flex; flex-direction: column; gap: 4px; }
+.kicker { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; color: var(--accent); }
+.lead { display: flex; flex-direction: column; gap: 12px; padding-bottom: 32px; border-bottom: 1px solid var(--rule); }
+.lead h2 { margin: 0; font-family: var(--serif); font-size: clamp(28px, 4vw, 40px); line-height: 1.15; font-weight: 700; }
+.lead p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--body); max-width: 72ch; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+section > h2 { margin: 0; font-family: var(--serif); font-size: 28px; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+section { display: flex; flex-direction: column; gap: 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px 32px; }
+.story { display: flex; flex-direction: column; gap: 8px; padding-top: 16px; border-top: 1px solid var(--rule); }
+.story h3 { margin: 0; font-family: var(--serif); font-size: 21px; line-height: 1.25; font-weight: 600; }
+.story p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--body); }
+aside .story { border-top-color: #CFCBC0; }
+aside .story h3 { font-size: 18px; }
+aside > h2 { margin: 0; font-family: var(--serif); font-size: 26px; }
+.desk { display: flex; flex-direction: column; gap: 14px; padding: 20px; border: 2px solid var(--ink); border-radius: 8px; background: #fff; }
+.desk h3 { margin: 0; font-size: 18px; }
+.desk-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; }
+.desk-row a { font-family: var(--serif); font-size: 19px; font-weight: 600; flex: 1 1 320px; }
+.empty { margin: 0; font-size: 14px; color: var(--muted); }
+footer { display: flex; flex-direction: column; gap: 8px; padding-top: 16px; border-top: 2px solid var(--ink); font-size: 13px; color: var(--muted); }
+footer .stats { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+footer p { margin: 0; }
+</style>
+</head>
+<body>
+
+
+
+
+
+<div class="wrap">
+<header>
+  <div class="dateline">
+    <span>Wednesday, 2 December 2026</span>
+    <span>Karachi edition, built 03:54 PKT</span>
+    <span>Covering the last 25 hours</span>
+  </div>
+  <div class="bar"></div>
+  <h1 class="mast">The Morning Brief</h1>
+  <p class="tagline">Microsoft Data &amp; AI, industry and clients, and the global AI agenda</p>
+  <div class="navrow">
+    <nav aria-label="Sections">
+      <a href="#microsoft">Microsoft Watch</a>
+      <a href="#industry">Industry &amp; Clients</a>
+      <a href="#global">Global AI Agenda</a>
+      <a href="#side">Off the Clock</a>
+      <a href="#markets">Markets</a>
+    </nav>
+    <div class="legend">
+      <span>Source grade:</span>
+      <span class="g gA">A Official</span>
+      <span class="g gB">B Reputable</span>
+      <span class="g gC">C Unconfirmed</span>
+    </div>
+  </div>
+</header>
+
+<div class="columns">
+<main>
+  
+  <article class="lead">
+    <div class="kicker">Lead story: Microsoft AI news</div>
+    <h2><a href="https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/" target="_blank" rel="noopener">Designing tomorrow’s airport journeys with the help of Microsoft Copilot</a></h2>
+    <p>The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source .</p>
+    <div class="meta">
+  <span class="g gA" title="Official or primary source">A</span>
+  <span>Microsoft Source (AI)</span><span>2 h ago</span>
+  
+  
+</div>
+  </article>
+  
+
+  <section id="microsoft">
+    <h2>Microsoft Watch</h2>
+    <div class="desk">
+      <div class="desk-row" style="justify-content: space-between">
+        <h3>Pricing &amp; Licensing Desk</h3>
+        <span class="meta">Shown as fact only when Microsoft confirms it</span>
+      </div>
+      
+      
+      
+      <p class="empty">No pricing or licensing changes found today.</p>
+      
+    </div>
+    <div class="desk">
+      <div class="desk-row" style="justify-content: space-between">
+        <h3>Events &amp; Certification Desk</h3>
+        <span class="meta">Microsoft, fintech and AI events, and exam voucher offers (last 7 days)</span>
+      </div>
+      
+      
+      
+      <div class="desk-row"><span class="g gB">Fintech and AI event</span><a href="https://www.dawn.com/news/2048306/pakistan-russia-call-for-ensuring-afghan-soil-not-used-by-terrorist-groups" target="_blank" rel="noopener">Pakistan, Russia call for ensuring Afghan soil not used by terrorist groups</a><span class="meta">Dawn, 3 h ago</span></div>
+      
+      <div class="desk-row"><span class="g gB">Fintech and AI event</span><a href="https://www.brecorder.com/news/40451554/nvidias-huang-to-face-congress-after-spy-scandal-triggered-leadership-crisis" target="_blank" rel="noopener">Nvidia&#39;s Huang to face Congress after spy scandal triggered leadership crisis</a><span class="meta">Business Recorder (Latest), 11 h ago</span></div>
+      
+      <div class="desk-row"><span class="g gB">Fintech and AI event</span><a href="https://www.brecorder.com/news/40451549/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo" target="_blank" rel="noopener">Nvidia debuts supercomputer for space data centers amid lawmakers&#39; scrutiny of CEO</a><span class="meta">Business Recorder (Latest), 12 h ago</span></div>
+      
+      <div class="desk-row"><span class="g gB">Fintech and AI event</span><a href="https://www.brecorder.com/news/40451503/amazons-aws-unveils-new-software-bugfinder-at-annual-conference" target="_blank" rel="noopener">Amazon&#39;s AWS unveils new software bugfinder at annual conference</a><span class="meta">Business Recorder (Technology), 19 h ago</span></div>
+      
+      <div class="desk-row"><span class="g gB">Fintech and AI event</span><a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/" target="_blank" rel="noopener">AI has helped crack the No. 1 problem in math. What now?</a><span class="meta">MIT Technology Review (AI), 28 h ago</span></div>
+      
+      
+      
+      <p class="empty">Voucher terms vary by offer and region; check eligibility on the offer page before registering.</p>
+    </div>
+    
+    <div class="grid"><article class="story">
+  <div class="kicker">Azure updates</div>
+  <h3><a href="https://azure.microsoft.com/updates?id=582081" target="_blank" rel="noopener">[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central</a></h3>
+  <p>Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an</p>
+  <div class="meta">
+  <span class="g gA" title="Official or primary source">A</span>
+  <span>Azure Updates</span><span>5 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Copilot and Microsoft 365</div>
+  <h3><a href="https://www.microsoft.com/microsoft-365/roadmap?id=582254" target="_blank" rel="noopener">Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes</a></h3>
+  <p>Meeting recordings and notes now automatically inherit your meeting’s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access controls and data...</p>
+  <div class="meta">
+  <span class="g gA" title="Official or primary source">A</span>
+  <span>Microsoft 365 Roadmap</span><span>22 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Copilot and Microsoft 365</div>
+  <h3><a href="https://www.microsoft.com/microsoft-365/roadmap?id=582072" target="_blank" rel="noopener">Dynamics 365 Sales: Configure the fields AI-powered Data Enrichment updates and test the agent before rollout</a></h3>
+  <p>AI-powered Data Enrichment now shows admins which fields the agent updates and lets them test it on a sample email or meeting before sellers see any suggestions. Both are available automatically in the Data Enrichment settings, so admins can tune the agent on their own data and...</p>
+  <div class="meta">
+  <span class="g gA" title="Official or primary source">A</span>
+  <span>Microsoft 365 Roadmap</span><span>22 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Copilot and Microsoft 365</div>
+  <h3><a href="https://www.microsoft.com/microsoft-365/roadmap?id=581902" target="_blank" rel="noopener">Dynamics 365 Project Operations: Project Level Policy Documents</a></h3>
+  <p>Lets projects use their own time, expense, and material policy documents when the Approvals Agent reviews submitted entries. Project-specific rules can reflect individual customer agreements or delivery requirements, while organization-wide policies remain the fallback for entry...</p>
+  <div class="meta">
+  <span class="g gA" title="Official or primary source">A</span>
+  <span>Microsoft 365 Roadmap</span><span>22 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Copilot and Microsoft 365</div>
+  <h3><a href="https://www.microsoft.com/microsoft-365/roadmap?id=581795" target="_blank" rel="noopener">Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot</a></h3>
+  <p>Customize how citations are copied Choose whether citations are included when you copy a Copilot response. Keep Copy with sources turned on to include citations with your copied content, making it easier to preserve and reference the original sources.</p>
+  <div class="meta">
+  <span class="g gA" title="Official or primary source">A</span>
+  <span>Microsoft 365 Roadmap</span><span>22 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Azure updates</div>
+  <h3><a href="https://azure.microsoft.com/updates?id=582185" target="_blank" rel="noopener">[In preview] Public Preview: PITR Immutability</a></h3>
+  <p>PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them</p>
+  <div class="meta">
+  <span class="g gA" title="Official or primary source">A</span>
+  <span>Azure Updates</span><span>24 h ago</span>
+  
+  
+</div>
+</article></div>
+    
+  </section>
+
+  <section id="industry">
+    <h2>Industry &amp; Clients</h2>
+    
+    <div class="grid"><article class="story">
+  <div class="kicker">Banking and fintech</div>
+  <h3><a href="https://www.finextra.com/newsarticle/48842/veridox-raises-65m-to-help-insurers-take-on-ai-fraud?utm_medium=rssfinextra&amp;utm_source=finextrafeed" target="_blank" rel="noopener">Veridox raises $6.5m to help insurers take on AI fraud</a></h3>
+  
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>Finextra</span><span>2 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Pakistan</div>
+  <h3><a href="https://www.dawn.com/news/2048306/pakistan-russia-call-for-ensuring-afghan-soil-not-used-by-terrorist-groups" target="_blank" rel="noopener">Pakistan, Russia call for ensuring Afghan soil not used by terrorist groups</a></h3>
+  
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>Dawn</span><span>3 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Pakistan banking and business</div>
+  <h3><a href="https://www.brecorder.com/news/40451577/israels-eisenkot-nears-government-deal-that-could-oust-netanyahu" target="_blank" rel="noopener">Israel&#39;s Eisenkot nears government deal that could oust Netanyahu</a></h3>
+  
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>Business Recorder (Latest)</span><span>3 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Pakistan banking and business</div>
+  <h3><a href="https://www.brecorder.com/news/40451571/the-offline-ai-paradox-keeping-data-private-doesnt-necessarily-make-it-secure" target="_blank" rel="noopener">The offline AI paradox: keeping data private doesn&#39;t necessarily make it secure</a></h3>
+  
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>Business Recorder (Latest)</span><span>6 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Pakistan banking and business</div>
+  <h3><a href="https://www.brecorder.com/news/40451572/ford-stops-car-production-in-germany-after-nearly-a-century" target="_blank" rel="noopener">Ford stops car production in Germany after nearly a century</a></h3>
+  
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>Business Recorder (Latest)</span><span>7 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Pakistan</div>
+  <h3><a href="https://www.dawn.com/news/2048354/nvidias-huang-tells-congress-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative" target="_blank" rel="noopener">Nvidia&#39;s Huang tells Congress he did not believe Alice Huang was a Chinese intelligence operative</a></h3>
+  
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>Dawn</span><span>7 h ago</span>
+  
+  <span>Also covered by Business Recorder (Latest)</span>
+</div>
+</article><article class="story">
+  <div class="kicker">Banking and fintech</div>
+  <h3><a href="https://www.finextra.com/newsarticle/48838/pra-and-lloyds-chiefs-raise-encryption-concerns?utm_medium=rssfinextra&amp;utm_source=finextrafeed" target="_blank" rel="noopener">PRA and Lloyds chiefs raise encryption concerns</a></h3>
+  
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>Finextra</span><span>7 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Pakistan</div>
+  <h3><a href="https://www.dawn.com/news/2048349/november-inflation-edges-up-to-97pc-reversing-two-month-decline" target="_blank" rel="noopener">November inflation edges up to 9.7pc, reversing two-month decline</a></h3>
+  
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>Dawn</span><span>8 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Fintech</div>
+  <h3><a href="https://thefintechtimes.com/world-gold-council-central-bank-buying-hits-321t-in-q3-2026/" target="_blank" rel="noopener">World Gold Council: Central Bank Buying Hits 321t in Q3 2026</a></h3>
+  
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>The Fintech Times</span><span>8 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">Banking and fintech</div>
+  <h3><a href="https://www.finextra.com/newsarticle/48837/monzo-expands-multi-currency-account-offering?utm_medium=rssfinextra&amp;utm_source=finextrafeed" target="_blank" rel="noopener">Monzo expands multi-currency account offering</a></h3>
+  
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>Finextra</span><span>8 h ago</span>
+  
+  
+</div>
+</article></div>
+    
+  </section>
+
+  <section id="global">
+    <h2>Global AI Agenda</h2>
+    
+    <div class="grid"><article class="story">
+  <div class="kicker">AI breakthrough</div>
+  <h3><a href="https://openai.com/index/openai-aws-reinvent-2026" target="_blank" rel="noopener">OpenAI and AWS expand partnership at re:Invent</a></h3>
+  <p>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</p>
+  <div class="meta">
+  <span class="g gA" title="Official or primary source">A</span>
+  <span>OpenAI News</span><span>6 h ago</span>
+  <span class="tag">Company announcement</span>
+  
+</div>
+</article><article class="story">
+  <div class="kicker">AI news</div>
+  <h3><a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history" target="_blank" rel="noopener">Google will allow you to opt out of AI training without losing your search history</a></h3>
+  <p>Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It&#39;s a reversal of a policy change from earlier this year, which required you to switch off the...</p>
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>The Verge (AI)</span><span>under 1 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">AI industry</div>
+  <h3><a href="https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/" target="_blank" rel="noopener">SpaceX is planning to launch $19 billion of chips into space every year</a></h3>
+  <p>SpaceX and Nvidia revealed the chip configuration for Elon Musk&#39;s future Starmind constellation.</p>
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>TechCrunch (AI)</span><span>1 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">AI industry</div>
+  <h3><a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" target="_blank" rel="noopener">Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</a></h3>
+  <p>Forty-two state attorneys general are trying to block Character.AI&#39;s data sales deal, arguing that the buyer would not be obligated to honor the chatbot&#39;s privacy policy.</p>
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>TechCrunch (AI)</span><span>1 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">AI news</div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped" target="_blank" rel="noopener">Anthropic seemed poised to end privacy — then its research dropped</a></h3>
+  <p>For days, the AI world&#39;s rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard...</p>
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>The Verge (AI)</span><span>1 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">AI industry</div>
+  <h3><a href="https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/" target="_blank" rel="noopener">There’s a lot of open-source robotics data all of a sudden</a></h3>
+  <p>One nugget of data stood out from Hugging Face&#39;s semi-annual State of Open Source report: a giant rise in people sharing data from their robots.</p>
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>TechCrunch (AI)</span><span>2 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">AI news</div>
+  <h3><a href="https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report" target="_blank" rel="noopener">Google reportedly plans to ‘fundamentally shift’ Search with AI</a></h3>
+  <p>Google plans to turn Search into a &#34;personal knowledge agent&#34; that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she...</p>
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>The Verge (AI)</span><span>2 h ago</span>
+  
+  
+</div>
+</article><article class="story">
+  <div class="kicker">AI industry</div>
+  <h3><a href="https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/" target="_blank" rel="noopener">SpaceX wants to power Starmind data center by skirting major source air pollution regulations</a></h3>
+  <p>SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.</p>
+  <div class="meta">
+  <span class="g gB" title="Reputable secondary source">B</span>
+  <span>TechCrunch (AI)</span><span>2 h ago</span>
+  
+  
+</div>
+</article></div>
+    
+  </section>
+</main>
+
+<div class="sidecol">
+<aside id="side" aria-label="Off the Clock">
+  <div>
+    <h2>Off the Clock</h2>
+    <p class="empty">Career and personal interests</p>
+  </div>
+  
+  <p class="empty">No new stories from these sources in the last 25 hours.</p>
+</aside>
+
+
+
+
+
+<aside id="markets" aria-label="Markets" class="mk">
+  <div>
+    <h2 style="margin:0;font-family:var(--serif);font-size:26px">Markets</h2>
+    <p class="empty">Daily snapshot taken when the paper was built, not live prices. For information only, not investment advice.</p>
+  </div>
+
+  <div class="mk-sub">
+    <h3>Open market rates (PKR)</h3>
+    
+    <table><thead><tr><th>Currency</th><th class="r">Buying</th><th class="r">Selling</th></tr></thead><tbody>
+    <tr><td>USD</td><td class="r">277.25</td><td class="r">278.40</td></tr><tr><td>EUR</td><td class="r">302.39</td><td class="r">305.67</td></tr><tr><td>GBP</td><td class="r">362.40</td><td class="r">366.05</td></tr><tr><td>AED</td><td class="r">75.57</td><td class="r">76.18</td></tr><tr><td>SAR</td><td class="r">73.99</td><td class="r">74.51</td></tr>
+    </tbody></table>
+    <p class="src"><span class="g gA">A</span> <a href="https://www.sbp.org.pk/assets/document/open-market-closing-exchange-rates-30-November-2026.pdf" target="_blank" rel="noopener">ECAP open market closing rates (via State Bank of Pakistan)</a>, closing rates of 30 Nov 2026</p>
+    
+  </div>
+
+  <div class="mk-sub">
+    <h3>Gold</h3>
+    <table><tbody>
+      <tr><td>24K per tola (Pakistan)</td><td class="r">≈ Rs 378,614</td></tr>
+      <tr><td>International, per ounce</td><td class="r">US$ 3,606.57</td></tr>
+    </tbody></table>
+    <p class="src"><span class="tag">Estimate</span> Official APGJSA rate not found today. Estimated from the international price plus a US$20 premium, at the open market USD selling rate. Check the official rate before buying or selling.</p>
+    <p class="src"><span class="g gC">C</span> International price from <a href="https://api.gold-api.com/price/XAU" target="_blank" rel="noopener">gold-api.com</a></p>
+  </div>
+
+  <div class="mk-sub">
+    <h3>PSX indices</h3>
+    
+    <table><tbody>
+    <tr><td>KSE-100</td><td class="r big">177,581.48</td><td class="r"><span class="up">+0.48%</span></td></tr><tr><td>KMI-30 (Meezan)</td><td class="r big">256,240.69</td><td class="r"><span class="up">+0.52%</span></td></tr>
+    </tbody></table>
+    
+  </div>
+
+  
+  <div class="mk-sub">
+    <h3>KSE-100: largest 10 companies</h3>
+    <table><thead><tr><th>Symbol</th><th class="r">Price (Rs)</th><th class="r">Change</th></tr></thead><tbody>
+<tr><td title="Fauji Fertilizer Company Limited">FFC</td><td class="r">578.01</td><td class="r"><span class="up">+0.49%</span></td></tr><tr><td title="United Bank Limited">UBL</td><td class="r">424.99</td><td class="r"><span class="up">+0.13%</span></td></tr><tr><td title="Engro Holdings Limited">ENGROH</td><td class="r">301.77</td><td class="r"><span class="up">+1.60%</span></td></tr><tr><td title="Meezan Bank Limited">MEBL</td><td class="r">549.28</td><td class="r"><span class="up">+0.31%</span></td></tr><tr><td title="The Hub Power Company Limited">HUBC</td><td class="r">210.75</td><td class="r"><span class="up">+0.10%</span></td></tr><tr><td title="Oil &amp; Gas Development Company Limited">OGDC</td><td class="r">308.78</td><td class="r"><span class="up">+0.30%</span></td></tr><tr><td title="Lucky Cement Limited">LUCK</td><td class="r">421.05</td><td class="r"><span class="up">+0.84%</span></td></tr><tr><td title="Habib Bank Limited">HBL</td><td class="r">305.35</td><td class="r"><span class="up">+0.88%</span></td></tr><tr><td title="Mari Energies Limited">MARI</td><td class="r">725.36</td><td class="r"><span class="up">+1.01%</span></td></tr><tr><td title="MCB Bank Limited">MCB</td><td class="r">404.98</td><td class="r"><span class="up">+0.42%</span></td></tr>
+</tbody></table>
+  </div>
+  
+  
+  <div class="mk-sub">
+    <h3>KSE-100: top gainers</h3>
+    <table><thead><tr><th>Symbol</th><th class="r">Price (Rs)</th><th class="r">Change</th></tr></thead><tbody>
+<tr><td title="Pak-Gulf Leasing Company Limited">PGLC</td><td class="r">19.51</td><td class="r"><span class="up">+7.20%</span></td></tr><tr><td title="Tariq Glass Industries Limited">TGL</td><td class="r">194.87</td><td class="r"><span class="up">+4.00%</span></td></tr><tr><td title="Service Industries Limited">SRVI</td><td class="r">176.23</td><td class="r"><span class="up">+3.93%</span></td></tr><tr><td title="Bank Makramah Limited">BML</td><td class="r">61.53</td><td class="r"><span class="up">+3.64%</span></td></tr><tr><td title="Yousaf Weaving Mills Limited">YOUW</td><td class="r">6.45</td><td class="r"><span class="up">+3.37%</span></td></tr><tr><td title="Adamjee Insurance Company Limited">AICL</td><td class="r">81.72</td><td class="r"><span class="up">+2.99%</span></td></tr><tr><td title="TPL REIT Fund I">TPLRF1</td><td class="r">9.11</td><td class="r"><span class="up">+2.59%</span></td></tr><tr><td title="Fauji Foods Limited">FFL</td><td class="r">14.79</td><td class="r"><span class="up">+2.42%</span></td></tr><tr><td title="Interloop Limited">ILP</td><td class="r">103.48</td><td class="r"><span class="up">+2.08%</span></td></tr><tr><td title="HBL Growth Fund">HGFA</td><td class="r">13.50</td><td class="r"><span class="up">+1.81%</span></td></tr>
+</tbody></table>
+  </div>
+  <div class="mk-sub">
+    <h3>KSE-100: top losers</h3>
+    <table><thead><tr><th>Symbol</th><th class="r">Price (Rs)</th><th class="r">Change</th></tr></thead><tbody>
+<tr><td title="Ibrahim Fibres Limited">IBFL</td><td class="r">234.85</td><td class="r"><span class="down">-5.39%</span></td></tr><tr><td title="Ghani Glass Limited">GHGL</td><td class="r">39.21</td><td class="r"><span class="down">-1.95%</span></td></tr><tr><td title="First Habib Modaraba">FHAM</td><td class="r">28.59</td><td class="r"><span class="down">-1.41%</span></td></tr><tr><td title="Sui Southern Gas Company Limited">SSGC</td><td class="r">24.60</td><td class="r"><span class="down">-1.40%</span></td></tr><tr><td title="Noventra Limited">NOVENTRA</td><td class="r">24.82</td><td class="r"><span class="down">-1.12%</span></td></tr><tr><td title="Indus Motor Company Limited">INDU</td><td class="r">1,813.06</td><td class="r"><span class="down">-0.94%</span></td></tr><tr><td title="Kohinoor Textile Mills Limited">KTML</td><td class="r">45.18</td><td class="r"><span class="down">-0.83%</span></td></tr><tr><td title="Standard Chartered Bank (Pak) Ltd">SCBPL</td><td class="r">59.53</td><td class="r"><span class="down">-0.78%</span></td></tr><tr><td title="Lucky Core Industries Limited">LCI</td><td class="r">182.22</td><td class="r"><span class="down">-0.74%</span></td></tr><tr><td title="Bannu Woollen Mills Limited">BNWM</td><td class="r">63.76</td><td class="r"><span class="down">-0.65%</span></td></tr>
+</tbody></table>
+  </div>
+  
+  
+  <div class="mk-sub">
+    <h3>KMI-30: top gainers</h3>
+    <table><thead><tr><th>Symbol</th><th class="r">Price (Rs)</th><th class="r">Change</th></tr></thead><tbody>
+<tr><td title="Fauji Foods Limited">FFL</td><td class="r">14.79</td><td class="r"><span class="up">+2.42%</span></td></tr><tr><td title="Engro Holdings Limited">ENGROH</td><td class="r">301.77</td><td class="r"><span class="up">+1.60%</span></td></tr><tr><td title="Honda Atlas Cars (Pakistan) Limited">HCAR</td><td class="r">206.82</td><td class="r"><span class="up">+1.34%</span></td></tr><tr><td title="Citi Pharma Ltd.">CPHL</td><td class="r">64.12</td><td class="r"><span class="up">+1.28%</span></td></tr><tr><td title="Ghandhara Industries Limited">GHNI</td><td class="r">1,213.81</td><td class="r"><span class="up">+1.24%</span></td></tr>
+</tbody></table>
+  </div>
+  <div class="mk-sub">
+    <h3>KMI-30: top losers</h3>
+    <table><thead><tr><th>Symbol</th><th class="r">Price (Rs)</th><th class="r">Change</th></tr></thead><tbody>
+<tr><td title="Treet Corporation Limited">TREET</td><td class="r">27.93</td><td class="r"><span class="down">-2.17%</span></td></tr><tr><td title="National Refinery Limited">NRL</td><td class="r">459.83</td><td class="r"><span class="down">-2.13%</span></td></tr><tr><td title="Sui Southern Gas Company Limited">SSGC</td><td class="r">24.60</td><td class="r"><span class="down">-1.40%</span></td></tr><tr><td title="Pakistan Refinery Limited">PRL</td><td class="r">79.04</td><td class="r"><span class="down">-0.55%</span></td></tr><tr><td title="Pakistan State Oil Company Limited">PSO</td><td class="r">356.82</td><td class="r"><span class="down">-0.47%</span></td></tr>
+</tbody></table>
+  </div>
+  
+  <p class="src"><span class="g gA">A</span> Stock and index data from the <a href="https://dps.psx.com.pk/" target="_blank" rel="noopener">PSX Data Portal</a>, last trading session.</p>
+</aside>
+
+</div>
+</div>
+
+<footer>
+  <div class="stats">
+    <span>Sources checked: 25</span>
+    <span>Sources reached: 23</span>
+    <span>Stories: 41</span>
+    <span>Duplicates merged: 1</span>
+  </div>
+  <p>Could not reach today: arXiv General Economics, arXiv Quantitative Finance.</p>
+  <p>Every headline links to the original article. Summaries are taken from each source's own feed; check the original before quoting it to a client.</p>
+</footer>
+</div>
+</body>
+</html>

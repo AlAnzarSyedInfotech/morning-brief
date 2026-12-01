@@ -1,28 +1,28 @@
 {
-  "date": "Monday, 30 November 2026",
+  "date": "Wednesday, 2 December 2026",
   "top": [
     {
-      "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets",
-      "link": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
-      "grade": "B",
-      "source": "GeekWire"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "title": "Designing tomorrow\u2019s airport journeys with the help of Microsoft Copilot",
+      "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
       "grade": "A",
-      "source": "Google AI Blog"
+      "source": "Microsoft Source (AI)"
     },
     {
-      "title": "Taiwan\u2019s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "grade": "B",
-      "source": "TechCrunch (AI)"
+      "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
+      "link": "https://azure.microsoft.com/updates?id=582081",
+      "grade": "A",
+      "source": "Azure Updates"
+    },
+    {
+      "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582254",
+      "grade": "A",
+      "source": "Microsoft 365 Roadmap"
     }
   ],
   "pricing_confirmed": 0,
   "pricing_reported": 0,
-  "events": 4,
+  "events": 5,
   "next_event": "",
   "offers": 0,
   "usd_open_market": {
@@ -32,11 +32,14 @@
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 254906.29,
-    "change": -1798.63,
-    "change_pct": -0.7
+    "value": 256240.69,
+    "change": 1334.4,
+    "change_pct": 0.52
   },
-  "stories": 33,
-  "sources_ok": 25,
-  "sources_failed": []
+  "stories": 41,
+  "sources_ok": 23,
+  "sources_failed": [
+    "arXiv General Economics",
+    "arXiv Quantitative Finance"
+  ]
 }
