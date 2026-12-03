@@ -1,28 +1,28 @@
 {
-  "date": "Wednesday, 2 December 2026",
+  "date": "Thursday, 3 December 2026",
   "top": [
     {
-      "title": "Designing tomorrow\u2019s airport journeys with the help of Microsoft Copilot",
-      "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
-      "grade": "A",
-      "source": "Microsoft Source (AI)"
+      "title": "Microsoft names new comms chief: Chris Manzini, PepsiCo exec and Edelman vet",
+      "link": "https://www.geekwire.com/2026/microsoft-names-new-comms-chief-chris-manzini-pepsico-exec-and-edelman-vet/",
+      "grade": "B",
+      "source": "GeekWire"
     },
     {
-      "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
-      "link": "https://azure.microsoft.com/updates?id=582081",
+      "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
       "grade": "A",
-      "source": "Azure Updates"
+      "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582254",
+      "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     }
   ],
   "pricing_confirmed": 0,
   "pricing_reported": 0,
-  "events": 5,
+  "events": 6,
   "next_event": "",
   "offers": 0,
   "usd_open_market": {
@@ -32,14 +32,11 @@
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 256240.69,
-    "change": 1334.4,
-    "change_pct": 0.52
+    "value": 255415.4,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "stories": 41,
-  "sources_ok": 23,
-  "sources_failed": [
-    "arXiv General Economics",
-    "arXiv Quantitative Finance"
-  ]
+  "stories": 43,
+  "sources_ok": 25,
+  "sources_failed": []
 }
