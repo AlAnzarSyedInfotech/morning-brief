@@ -1,21 +1,21 @@
 {
-  "date": "Thursday, 3 December 2026",
+  "date": "Friday, 4 December 2026",
   "top": [
     {
-      "title": "Microsoft names new comms chief: Chris Manzini, PepsiCo exec and Edelman vet",
-      "link": "https://www.geekwire.com/2026/microsoft-names-new-comms-chief-chris-manzini-pepsico-exec-and-edelman-vet/",
-      "grade": "B",
-      "source": "GeekWire"
+      "title": "A philosopher\u2019s take on AI: Responsibility must rest in human hands",
+      "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+      "grade": "A",
+      "source": "Microsoft Source (AI)"
     },
     {
-      "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
+      "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582703",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
+      "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     }
@@ -32,11 +32,11 @@
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 255415.4,
-    "change": 0.0,
-    "change_pct": 0.0
+    "value": 253590.39,
+    "change": -537.34,
+    "change_pct": -0.21
   },
-  "stories": 43,
+  "stories": 50,
   "sources_ok": 25,
   "sources_failed": []
 }
