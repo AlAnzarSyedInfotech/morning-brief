@@ -1,21 +1,21 @@
 {
-  "date": "Friday, 4 December 2026",
+  "date": "Saturday, 5 December 2026",
   "top": [
     {
-      "title": "A philosopher\u2019s take on AI: Responsibility must rest in human hands",
-      "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
-      "grade": "A",
-      "source": "Microsoft Source (AI)"
+      "title": "Out of Office: For this Microsoft director, a childhood parrot pal led to a home full of rescued birds",
+      "link": "https://www.geekwire.com/2026/out-of-office-for-this-microsoft-director-a-childhood-parrot-pal-led-to-a-home-full-of-rescued-birds/",
+      "grade": "B",
+      "source": "GeekWire"
     },
     {
-      "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582703",
+      "title": "Work IQ: Introducing SharePoint Tool in Work IQ",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570156",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
+      "title": "Dynamics 365 Human Resources: Copilot in Dynamics 365 - agentic case management",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581898",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     }
@@ -32,11 +32,11 @@
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 253590.39,
-    "change": -537.34,
-    "change_pct": -0.21
+    "value": 255270.48,
+    "change": 1142.75,
+    "change_pct": 0.45
   },
-  "stories": 50,
+  "stories": 34,
   "sources_ok": 25,
   "sources_failed": []
 }
