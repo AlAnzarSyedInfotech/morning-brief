@@ -1,23 +1,23 @@
 {
-  "date": "Sunday, 6 December 2026",
+  "date": "Monday, 7 December 2026",
   "top": [
     {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "title": "Microsoft swore it didn\u2019t overpay for Facebook, then sold too soon",
+      "link": "https://www.geekwire.com/2026/microsoft-swore-it-didnt-overpay-for-facebook-then-sold-too-soon/",
       "grade": "B",
-      "source": "The Verge (AI)"
+      "source": "GeekWire"
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "grade": "B",
       "source": "TechCrunch (AI)"
     },
     {
-      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
       "grade": "B",
-      "source": "The Verge (AI)"
+      "source": "Ars Technica (AI)"
     }
   ],
   "pricing_confirmed": 0,
@@ -32,11 +32,11 @@
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 255270.48,
-    "change": 1142.75,
-    "change_pct": 0.45
+    "value": 252656.31,
+    "change": -2614.17,
+    "change_pct": -1.02
   },
-  "stories": 19,
+  "stories": 31,
   "sources_ok": 25,
   "sources_failed": []
 }
