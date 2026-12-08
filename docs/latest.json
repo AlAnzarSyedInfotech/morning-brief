@@ -1,23 +1,23 @@
 {
-  "date": "Monday, 7 December 2026",
+  "date": "Tuesday, 8 December 2026",
   "top": [
     {
-      "title": "Microsoft swore it didn\u2019t overpay for Facebook, then sold too soon",
-      "link": "https://www.geekwire.com/2026/microsoft-swore-it-didnt-overpay-for-facebook-then-sold-too-soon/",
-      "grade": "B",
-      "source": "GeekWire"
+      "title": "AI safety can\u2019t wait\u2014We need bold action now to protect the public",
+      "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "grade": "A",
+      "source": "Official Microsoft Blog"
     },
     {
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "grade": "B",
-      "source": "TechCrunch (AI)"
+      "title": "Microsoft Purview: DLP for Microsoft Foundry agents",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582698",
+      "grade": "A",
+      "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "grade": "B",
-      "source": "Ars Technica (AI)"
+      "title": "Microsoft Contact Center Intelligence: conversational agent builder",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=575273",
+      "grade": "A",
+      "source": "Microsoft 365 Roadmap"
     }
   ],
   "pricing_confirmed": 0,
@@ -25,18 +25,16 @@
   "events": 6,
   "next_event": "",
   "offers": 0,
-  "usd_open_market": {
-    "code": "USD",
-    "buy": 277.25,
-    "sell": 278.4
-  },
+  "usd_open_market": null,
   "kmi30": {
     "name": "KMI30",
-    "value": 252656.31,
-    "change": -2614.17,
-    "change_pct": -1.02
+    "value": 252387.6,
+    "change": -268.71,
+    "change_pct": -0.11
   },
-  "stories": 31,
+  "stories": 44,
   "sources_ok": 25,
-  "sources_failed": []
+  "sources_failed": [
+    "Open market currency rates"
+  ]
 }
