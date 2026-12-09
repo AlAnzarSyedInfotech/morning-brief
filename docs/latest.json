@@ -1,23 +1,23 @@
 {
-  "date": "Tuesday, 8 December 2026",
+  "date": "Wednesday, 9 December 2026",
   "top": [
     {
-      "title": "AI safety can\u2019t wait\u2014We need bold action now to protect the public",
-      "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
       "grade": "A",
-      "source": "Official Microsoft Blog"
+      "source": "Microsoft Fabric Blog"
     },
     {
-      "title": "Microsoft Purview: DLP for Microsoft Foundry agents",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582698",
+      "title": "Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581796",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "Microsoft Contact Center Intelligence: conversational agent builder",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=575273",
+      "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+      "link": "https://azure.microsoft.com/updates?id=582662",
       "grade": "A",
-      "source": "Microsoft 365 Roadmap"
+      "source": "Azure Updates"
     }
   ],
   "pricing_confirmed": 0,
@@ -28,13 +28,14 @@
   "usd_open_market": null,
   "kmi30": {
     "name": "KMI30",
-    "value": 252387.6,
-    "change": -268.71,
-    "change_pct": -0.11
+    "value": 252698.36,
+    "change": 310.76,
+    "change_pct": 0.12
   },
-  "stories": 44,
+  "stories": 42,
   "sources_ok": 25,
   "sources_failed": [
-    "Open market currency rates"
+    "Open market currency rates",
+    "Pakistan gold rate"
   ]
 }
