@@ -1,23 +1,23 @@
 {
-  "date": "Wednesday, 9 December 2026",
+  "date": "Friday, 11 December 2026",
   "top": [
     {
-      "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
-      "grade": "A",
-      "source": "Microsoft Fabric Blog"
+      "title": "On the home turf of AWS and Azure, HP pitches a way around runaway AI cloud bills",
+      "link": "https://www.geekwire.com/2026/on-the-home-turf-of-aws-and-azure-hp-pitches-a-way-around-runaway-ai-cloud-bills/",
+      "grade": "B",
+      "source": "GeekWire"
     },
     {
-      "title": "Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581796",
+      "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583106",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
-      "link": "https://azure.microsoft.com/updates?id=582662",
+      "title": "Microsoft Edge: Skills Recorder",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582978",
       "grade": "A",
-      "source": "Azure Updates"
+      "source": "Microsoft 365 Roadmap"
     }
   ],
   "pricing_confirmed": 0,
@@ -25,17 +25,18 @@
   "events": 6,
   "next_event": "",
   "offers": 0,
-  "usd_open_market": null,
+  "usd_open_market": {
+    "code": "USD",
+    "buy": 277.36,
+    "sell": 278.43
+  },
   "kmi30": {
     "name": "KMI30",
-    "value": 252698.36,
-    "change": 310.76,
-    "change_pct": 0.12
+    "value": 251325.34,
+    "change": -1373.02,
+    "change_pct": -0.54
   },
-  "stories": 42,
+  "stories": 44,
   "sources_ok": 25,
-  "sources_failed": [
-    "Open market currency rates",
-    "Pakistan gold rate"
-  ]
+  "sources_failed": []
 }
