@@ -1,23 +1,23 @@
 {
-  "date": "Sunday, 13 December 2026",
+  "date": "Monday, 14 December 2026",
   "top": [
     {
-      "title": "Tech Moves: Impinj names CCO; Microsoft leader returns; Unify taps new CEO after SeekOut departure",
-      "link": "https://www.geekwire.com/2026/tech-moves-impinj-names-coo-microsoft-leader-returns-seekout-ceo-departs-for-unify/",
+      "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
       "grade": "B",
-      "source": "GeekWire"
+      "source": "TechCrunch (AI)"
     },
     {
-      "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
-      "grade": "A",
-      "source": "Microsoft 365 Roadmap"
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "grade": "B",
+      "source": "TechCrunch (AI)"
     },
     {
-      "title": "Introducing GPT\u20116.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "grade": "A",
-      "source": "OpenAI News"
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "grade": "B",
+      "source": "TechCrunch (AI)"
     }
   ],
   "pricing_confirmed": 0,
@@ -36,10 +36,9 @@
     "change": 257.99,
     "change_pct": 0.1
   },
-  "stories": 26,
-  "sources_ok": 25,
+  "stories": 15,
+  "sources_ok": 24,
   "sources_failed": [
-    "KSE100 stocks",
-    "KMI30 stocks"
+    "Microsoft Source (AI)"
   ]
 }
