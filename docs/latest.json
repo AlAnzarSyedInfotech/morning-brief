@@ -1,44 +1,42 @@
 {
-  "date": "Monday, 14 December 2026",
+  "date": "Tuesday, 15 December 2026",
   "top": [
     {
-      "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "grade": "B",
-      "source": "TechCrunch (AI)"
+      "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
+      "grade": "A",
+      "source": "Microsoft Fabric Blog"
     },
     {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "grade": "B",
-      "source": "TechCrunch (AI)"
+      "title": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
+      "grade": "A",
+      "source": "Microsoft Fabric Blog"
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "grade": "B",
-      "source": "TechCrunch (AI)"
+      "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+      "link": "https://azure.microsoft.com/updates?id=580100",
+      "grade": "A",
+      "source": "Azure Updates"
     }
   ],
-  "pricing_confirmed": 0,
+  "pricing_confirmed": 1,
   "pricing_reported": 0,
   "events": 6,
   "next_event": "",
   "offers": 1,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.18,
-    "sell": 278.18
+    "buy": 277.28,
+    "sell": 278.2
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 251583.33,
-    "change": 257.99,
-    "change_pct": 0.1
+    "value": 250939.68,
+    "change": -643.65,
+    "change_pct": -0.26
   },
-  "stories": 15,
-  "sources_ok": 24,
-  "sources_failed": [
-    "Microsoft Source (AI)"
-  ]
+  "stories": 40,
+  "sources_ok": 25,
+  "sources_failed": []
 }
