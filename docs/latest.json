@@ -1,42 +1,42 @@
 {
-  "date": "Tuesday, 15 December 2026",
+  "date": "Wednesday, 16 December 2026",
   "top": [
     {
-      "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
+      "title": "Bring your catalog, not your data: How we designed Catalog Federation in Microsoft OneLake (Generally Available)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636",
       "grade": "A",
       "source": "Microsoft Fabric Blog"
     },
     {
-      "title": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
+      "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581894",
       "grade": "A",
-      "source": "Microsoft Fabric Blog"
+      "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
-      "link": "https://azure.microsoft.com/updates?id=580100",
+      "title": "Dynamics 365 Contact Center: Orchestrate conversation distribution with natural language playbooks",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582055",
       "grade": "A",
-      "source": "Azure Updates"
+      "source": "Microsoft 365 Roadmap"
     }
   ],
-  "pricing_confirmed": 1,
+  "pricing_confirmed": 0,
   "pricing_reported": 0,
   "events": 6,
   "next_event": "",
   "offers": 1,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.28,
-    "sell": 278.2
+    "buy": 277.25,
+    "sell": 278.17
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 250939.68,
-    "change": -643.65,
-    "change_pct": -0.26
+    "value": 250959.44,
+    "change": 19.76,
+    "change_pct": 0.01
   },
-  "stories": 40,
+  "stories": 49,
   "sources_ok": 25,
   "sources_failed": []
 }
