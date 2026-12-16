@@ -8,14 +8,14 @@
       "source": "Microsoft Fabric Blog"
     },
     {
-      "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581894",
+      "title": "Microsoft Agent 365: FinOps - Agent value metrics",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "Dynamics 365 Contact Center: Orchestrate conversation distribution with natural language playbooks",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582055",
+      "title": "SharePoint: Prompt Gallery in Copilot",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583101",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     }
@@ -27,16 +27,16 @@
   "offers": 1,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.25,
+    "buy": 277.23,
     "sell": 278.17
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 250959.44,
-    "change": 19.76,
-    "change_pct": 0.01
+    "value": 249237.25,
+    "change": -1722.19,
+    "change_pct": -0.69
   },
-  "stories": 49,
+  "stories": 53,
   "sources_ok": 25,
   "sources_failed": []
 }
