@@ -1,45 +1,42 @@
 {
-  "date": "Thursday, 17 December 2026",
+  "date": "Friday, 18 December 2026",
   "top": [
     {
-      "title": "Why semantic model AI readiness comes first in conversational analytics",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
+      "title": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365",
       "grade": "A",
       "source": "Microsoft Fabric Blog"
     },
     {
-      "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+      "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+      "link": "https://azure.microsoft.com/updates?id=583435",
       "grade": "A",
-      "source": "Microsoft 365 Roadmap"
+      "source": "Azure Updates"
     },
     {
-      "title": "Dynamics 365 Finance and Operations cross-app: Access Dynamics 365 ERP apps data in Work IQ",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580466",
+      "title": "Beyond row counts: Benchmarking Project Osmos (Preview)",
+      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Beyond-row-counts-Benchmarking-Project-Osmos-Preview/ba-p/5465905",
       "grade": "A",
-      "source": "Microsoft 365 Roadmap"
+      "source": "Microsoft Fabric Blog"
     }
   ],
   "pricing_confirmed": 0,
   "pricing_reported": 0,
   "events": 6,
   "next_event": "",
-  "offers": 1,
+  "offers": 0,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.23,
-    "sell": 278.17
+    "buy": 277.54,
+    "sell": 278.3
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 248074.49,
-    "change": -1162.76,
-    "change_pct": -0.47
+    "value": 247985.35,
+    "change": -89.14,
+    "change_pct": -0.04
   },
-  "stories": 46,
+  "stories": 40,
   "sources_ok": 25,
-  "sources_failed": [
-    "KSE100 stocks",
-    "KMI30 stocks"
-  ]
+  "sources_failed": []
 }
