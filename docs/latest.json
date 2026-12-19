@@ -1,42 +1,42 @@
 {
-  "date": "Friday, 18 December 2026",
+  "date": "Saturday, 19 December 2026",
   "top": [
     {
-      "title": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365",
+      "title": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
+      "link": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/",
       "grade": "A",
-      "source": "Microsoft Fabric Blog"
+      "source": "Microsoft Power Platform Blog"
     },
     {
-      "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
-      "link": "https://azure.microsoft.com/updates?id=583435",
+      "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
       "grade": "A",
-      "source": "Azure Updates"
+      "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "Beyond row counts: Benchmarking Project Osmos (Preview)",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Beyond-row-counts-Benchmarking-Project-Osmos-Preview/ba-p/5465905",
+      "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
       "grade": "A",
-      "source": "Microsoft Fabric Blog"
+      "source": "Microsoft 365 Roadmap"
     }
   ],
-  "pricing_confirmed": 0,
+  "pricing_confirmed": 1,
   "pricing_reported": 0,
   "events": 6,
   "next_event": "",
   "offers": 0,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.54,
-    "sell": 278.3
+    "buy": 277.53,
+    "sell": 278.29
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 247985.35,
-    "change": -89.14,
-    "change_pct": -0.04
+    "value": 248183.67,
+    "change": 109.18,
+    "change_pct": 0.04
   },
-  "stories": 40,
+  "stories": 38,
   "sources_ok": 25,
   "sources_failed": []
 }
