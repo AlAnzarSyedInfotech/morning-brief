@@ -1,26 +1,26 @@
 {
-  "date": "Saturday, 19 December 2026",
+  "date": "Sunday, 20 December 2026",
   "top": [
     {
-      "title": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
-      "link": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/",
-      "grade": "A",
-      "source": "Microsoft Power Platform Blog"
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "grade": "B",
+      "source": "TechCrunch (AI)"
     },
     {
-      "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
-      "grade": "A",
-      "source": "Microsoft 365 Roadmap"
+      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "grade": "B",
+      "source": "TechCrunch (AI)"
     },
     {
-      "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
-      "grade": "A",
-      "source": "Microsoft 365 Roadmap"
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "grade": "B",
+      "source": "The Verge (AI)"
     }
   ],
-  "pricing_confirmed": 1,
+  "pricing_confirmed": 0,
   "pricing_reported": 0,
   "events": 6,
   "next_event": "",
@@ -36,7 +36,9 @@
     "change": 109.18,
     "change_pct": 0.04
   },
-  "stories": 38,
-  "sources_ok": 25,
-  "sources_failed": []
+  "stories": 18,
+  "sources_ok": 24,
+  "sources_failed": [
+    "Microsoft Source (AI)"
+  ]
 }
