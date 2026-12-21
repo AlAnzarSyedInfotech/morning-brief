@@ -1,28 +1,28 @@
 {
-  "date": "Sunday, 20 December 2026",
+  "date": "Monday, 21 December 2026",
   "top": [
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "title": "\u201cThe answer is no\u201d: What comes next after Americans voted against data centers?",
+      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
       "grade": "B",
-      "source": "TechCrunch (AI)"
+      "source": "Ars Technica (AI)"
     },
     {
-      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "title": "When we look at AI all we see is ourselves",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
       "grade": "B",
-      "source": "TechCrunch (AI)"
+      "source": "The Verge (AI)"
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "grade": "B",
       "source": "The Verge (AI)"
     }
   ],
   "pricing_confirmed": 0,
   "pricing_reported": 0,
-  "events": 6,
+  "events": 5,
   "next_event": "",
   "offers": 0,
   "usd_open_market": {
@@ -32,13 +32,15 @@
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 248183.67,
-    "change": 109.18,
-    "change_pct": 0.04
+    "value": 244755.58,
+    "change": -3428.09,
+    "change_pct": -1.38
   },
-  "stories": 18,
-  "sources_ok": 24,
+  "stories": 21,
+  "sources_ok": 22,
   "sources_failed": [
-    "Microsoft Source (AI)"
+    "Microsoft Source (AI)",
+    "Finextra",
+    "Dawn"
   ]
 }
