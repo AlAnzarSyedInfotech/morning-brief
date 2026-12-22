@@ -1,23 +1,23 @@
 {
-  "date": "Monday, 21 December 2026",
+  "date": "Tuesday, 22 December 2026",
   "top": [
     {
-      "title": "\u201cThe answer is no\u201d: What comes next after Americans voted against data centers?",
-      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "title": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit",
+      "link": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit/",
       "grade": "B",
-      "source": "Ars Technica (AI)"
+      "source": "GeekWire"
     },
     {
-      "title": "When we look at AI all we see is ourselves",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "grade": "B",
-      "source": "The Verge (AI)"
+      "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+      "grade": "A",
+      "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "grade": "B",
-      "source": "The Verge (AI)"
+      "title": "[Launched] Generally Available: Vector data type support in mssql-python",
+      "link": "https://azure.microsoft.com/updates?id=583697",
+      "grade": "A",
+      "source": "Azure Updates"
     }
   ],
   "pricing_confirmed": 0,
@@ -27,20 +27,20 @@
   "offers": 0,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.53,
-    "sell": 278.29
+    "buy": 277.44,
+    "sell": 278.14
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 244755.58,
-    "change": -3428.09,
-    "change_pct": -1.38
+    "value": 245528.02,
+    "change": 772.44,
+    "change_pct": 0.32
   },
-  "stories": 21,
+  "stories": 34,
   "sources_ok": 22,
   "sources_failed": [
     "Microsoft Source (AI)",
-    "Finextra",
-    "Dawn"
+    "arXiv General Economics",
+    "arXiv Quantitative Finance"
   ]
 }
