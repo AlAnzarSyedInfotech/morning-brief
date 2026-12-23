@@ -1,46 +1,40 @@
 {
-  "date": "Tuesday, 22 December 2026",
+  "date": "Wednesday, 23 December 2026",
   "top": [
     {
-      "title": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit",
-      "link": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit/",
+      "title": "In an AI-centric work world, what\u2019s next for Microsoft Office?",
+      "link": "https://www.geekwire.com/2026/in-an-ai-centric-work-world-whats-next-for-microsoft-office/",
       "grade": "B",
       "source": "GeekWire"
     },
     {
-      "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+      "title": "SharePoint: AI-powered workflows",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "[Launched] Generally Available: Vector data type support in mssql-python",
-      "link": "https://azure.microsoft.com/updates?id=583697",
+      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
       "grade": "A",
-      "source": "Azure Updates"
+      "source": "Microsoft 365 Roadmap"
     }
   ],
   "pricing_confirmed": 0,
   "pricing_reported": 0,
-  "events": 5,
+  "events": 6,
   "next_event": "",
   "offers": 0,
-  "usd_open_market": {
-    "code": "USD",
-    "buy": 277.44,
-    "sell": 278.14
-  },
+  "usd_open_market": null,
   "kmi30": {
     "name": "KMI30",
-    "value": 245528.02,
-    "change": 772.44,
-    "change_pct": 0.32
+    "value": 245441.82,
+    "change": -86.2,
+    "change_pct": -0.04
   },
-  "stories": 34,
-  "sources_ok": 22,
+  "stories": 35,
+  "sources_ok": 25,
   "sources_failed": [
-    "Microsoft Source (AI)",
-    "arXiv General Economics",
-    "arXiv Quantitative Finance"
+    "Open market currency rates"
   ]
 }
