@@ -1,40 +1,42 @@
 {
-  "date": "Wednesday, 23 December 2026",
+  "date": "Thursday, 24 December 2026",
   "top": [
     {
-      "title": "In an AI-centric work world, what\u2019s next for Microsoft Office?",
-      "link": "https://www.geekwire.com/2026/in-an-ai-centric-work-world-whats-next-for-microsoft-office/",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "grade": "B",
-      "source": "GeekWire"
+      "source": "The Verge (AI)"
     },
     {
-      "title": "SharePoint: AI-powered workflows",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
-      "grade": "A",
-      "source": "Microsoft 365 Roadmap"
+      "title": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "grade": "B",
+      "source": "MIT Technology Review (AI)"
     },
     {
-      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
-      "grade": "A",
-      "source": "Microsoft 365 Roadmap"
+      "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "grade": "B",
+      "source": "TechCrunch (AI)"
     }
   ],
   "pricing_confirmed": 0,
   "pricing_reported": 0,
-  "events": 6,
+  "events": 4,
   "next_event": "",
   "offers": 0,
-  "usd_open_market": null,
+  "usd_open_market": {
+    "code": "USD",
+    "buy": 277.39,
+    "sell": 278.12
+  },
   "kmi30": {
     "name": "KMI30",
-    "value": 245441.82,
-    "change": -86.2,
-    "change_pct": -0.04
+    "value": 245106.7,
+    "change": -335.12,
+    "change_pct": -0.14
   },
-  "stories": 35,
+  "stories": 30,
   "sources_ok": 25,
-  "sources_failed": [
-    "Open market currency rates"
-  ]
+  "sources_failed": []
 }
