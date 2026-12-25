@@ -1,34 +1,34 @@
 {
-  "date": "Thursday, 24 December 2026",
+  "date": "Friday, 25 December 2026",
   "top": [
     {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "grade": "B",
+      "source": "TechCrunch (AI)"
+    },
+    {
+      "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "grade": "B",
       "source": "The Verge (AI)"
     },
     {
-      "title": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "grade": "B",
-      "source": "MIT Technology Review (AI)"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "grade": "B",
       "source": "TechCrunch (AI)"
     }
   ],
   "pricing_confirmed": 0,
   "pricing_reported": 0,
-  "events": 4,
+  "events": 2,
   "next_event": "",
   "offers": 0,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.39,
-    "sell": 278.12
+    "buy": 277.5,
+    "sell": 278.25
   },
   "kmi30": {
     "name": "KMI30",
@@ -36,7 +36,7 @@
     "change": -335.12,
     "change_pct": -0.14
   },
-  "stories": 30,
+  "stories": 27,
   "sources_ok": 25,
   "sources_failed": []
 }
