@@ -1,23 +1,23 @@
 {
-  "date": "Friday, 25 December 2026",
+  "date": "Saturday, 26 December 2026",
   "top": [
     {
-      "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "grade": "B",
       "source": "TechCrunch (AI)"
     },
     {
-      "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "grade": "B",
       "source": "The Verge (AI)"
     },
     {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "title": "Heavy snowfall brings GB to a standstill, leaving roads blocked and locals stranded",
+      "link": "https://www.dawn.com/news/2053917/heavy-snowfall-brings-gb-to-a-standstill-leaving-roads-blocked-and-locals-stranded",
       "grade": "B",
-      "source": "TechCrunch (AI)"
+      "source": "Dawn"
     }
   ],
   "pricing_confirmed": 0,
@@ -36,7 +36,7 @@
     "change": -335.12,
     "change_pct": -0.14
   },
-  "stories": 27,
+  "stories": 16,
   "sources_ok": 25,
   "sources_failed": []
 }
