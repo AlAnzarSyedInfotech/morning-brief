@@ -1,23 +1,23 @@
 {
-  "date": "Saturday, 26 December 2026",
+  "date": "Sunday, 27 December 2026",
   "top": [
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "title": "Microsoft\u2019s buyouts, Zuck\u2019s superyacht, Seattle\u2019s \u2018third act,\u2019 and more of the year\u2019s top stories",
+      "link": "https://www.geekwire.com/2026/microsofts-buyouts-zucks-superyacht-seattles-third-act-and-more-of-the-years-top-stories/",
+      "grade": "B",
+      "source": "GeekWire"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "grade": "B",
       "source": "TechCrunch (AI)"
     },
     {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "grade": "B",
-      "source": "The Verge (AI)"
-    },
-    {
-      "title": "Heavy snowfall brings GB to a standstill, leaving roads blocked and locals stranded",
-      "link": "https://www.dawn.com/news/2053917/heavy-snowfall-brings-gb-to-a-standstill-leaving-roads-blocked-and-locals-stranded",
-      "grade": "B",
-      "source": "Dawn"
+      "source": "TechCrunch (AI)"
     }
   ],
   "pricing_confirmed": 0,
@@ -36,7 +36,7 @@
     "change": -335.12,
     "change_pct": -0.14
   },
-  "stories": 16,
+  "stories": 21,
   "sources_ok": 25,
   "sources_failed": []
 }
