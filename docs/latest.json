@@ -1,42 +1,42 @@
 {
-  "date": "Sunday, 27 December 2026",
+  "date": "Monday, 28 December 2026",
   "top": [
     {
-      "title": "Microsoft\u2019s buyouts, Zuck\u2019s superyacht, Seattle\u2019s \u2018third act,\u2019 and more of the year\u2019s top stories",
-      "link": "https://www.geekwire.com/2026/microsofts-buyouts-zucks-superyacht-seattles-third-act-and-more-of-the-years-top-stories/",
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "grade": "B",
-      "source": "GeekWire"
+      "source": "Ars Technica (AI)"
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "title": "I\u2019m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "grade": "B",
-      "source": "TechCrunch (AI)"
+      "source": "The Verge (AI)"
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "grade": "B",
-      "source": "TechCrunch (AI)"
+      "source": "The Verge (AI)"
     }
   ],
   "pricing_confirmed": 0,
   "pricing_reported": 0,
-  "events": 2,
+  "events": 1,
   "next_event": "",
   "offers": 0,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.5,
-    "sell": 278.25
+    "buy": 277.39,
+    "sell": 278.23
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 245106.7,
-    "change": -335.12,
-    "change_pct": -0.14
+    "value": 244229.32,
+    "change": -877.38,
+    "change_pct": -0.36
   },
-  "stories": 21,
+  "stories": 24,
   "sources_ok": 25,
   "sources_failed": []
 }
