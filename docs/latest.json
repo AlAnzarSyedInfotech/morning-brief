@@ -1,23 +1,23 @@
 {
-  "date": "Tuesday, 29 December 2026",
+  "date": "Wednesday, 30 December 2026",
   "top": [
     {
-      "title": "Plan your Fabric governance architecture with policies (Preview)",
-      "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+      "title": "Customize Power Pages with Client API: Generally Available",
+      "link": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/customize-power-pages-with-client-api-generally-available/",
       "grade": "A",
-      "source": "Microsoft Fabric Blog"
+      "source": "Microsoft Power Platform Blog"
     },
     {
-      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583881",
+      "title": "Copilot Studio: Agent triggers for GCCHigh",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583883",
       "grade": "A",
       "source": "Microsoft 365 Roadmap"
     },
     {
-      "title": "Copilot Studio: Service principal owner for workflows in GCC High",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583879",
-      "grade": "A",
-      "source": "Microsoft 365 Roadmap"
+      "title": "The year seemingly every climate story became a data center story",
+      "link": "https://www.geekwire.com/2026/the-year-seemingly-every-climate-story-became-a-data-center-story/",
+      "grade": "B",
+      "source": "GeekWire"
     }
   ],
   "pricing_confirmed": 0,
@@ -27,16 +27,16 @@
   "offers": 0,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.39,
-    "sell": 278.23
+    "buy": 277.37,
+    "sell": 278.22
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 244778.38,
-    "change": 549.06,
-    "change_pct": 0.22
+    "value": 244964.2,
+    "change": 185.82,
+    "change_pct": 0.08
   },
-  "stories": 33,
+  "stories": 34,
   "sources_ok": 25,
   "sources_failed": []
 }
