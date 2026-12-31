@@ -1,42 +1,42 @@
 {
-  "date": "Wednesday, 30 December 2026",
+  "date": "Thursday, 31 December 2026",
   "top": [
     {
-      "title": "Customize Power Pages with Client API: Generally Available",
-      "link": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/customize-power-pages-with-client-api-generally-available/",
-      "grade": "A",
-      "source": "Microsoft Power Platform Blog"
-    },
-    {
-      "title": "Copilot Studio: Agent triggers for GCCHigh",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583883",
-      "grade": "A",
-      "source": "Microsoft 365 Roadmap"
-    },
-    {
-      "title": "The year seemingly every climate story became a data center story",
-      "link": "https://www.geekwire.com/2026/the-year-seemingly-every-climate-story-became-a-data-center-story/",
+      "title": "2026\u2019s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "grade": "B",
-      "source": "GeekWire"
+      "source": "The Verge (AI)"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "grade": "B",
+      "source": "TechCrunch (AI)"
+    },
+    {
+      "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "grade": "B",
+      "source": "The Verge (AI)"
     }
   ],
   "pricing_confirmed": 0,
   "pricing_reported": 0,
-  "events": 1,
+  "events": 0,
   "next_event": "",
   "offers": 0,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.37,
-    "sell": 278.22
+    "buy": 277.35,
+    "sell": 278.21
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 244964.2,
-    "change": 185.82,
-    "change_pct": 0.08
+    "value": 246501.55,
+    "change": 1537.35,
+    "change_pct": 0.63
   },
-  "stories": 34,
+  "stories": 22,
   "sources_ok": 25,
   "sources_failed": []
 }
