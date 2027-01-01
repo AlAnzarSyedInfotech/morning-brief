@@ -1,23 +1,23 @@
 {
-  "date": "Thursday, 31 December 2026",
+  "date": "Friday, 1 January 2027",
   "top": [
     {
-      "title": "2026\u2019s biggest power play",
-      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
       "grade": "B",
-      "source": "The Verge (AI)"
+      "source": "Ars Technica (AI)"
     },
     {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "grade": "B",
       "source": "TechCrunch (AI)"
     },
     {
-      "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "grade": "B",
-      "source": "The Verge (AI)"
+      "source": "TechCrunch (AI)"
     }
   ],
   "pricing_confirmed": 0,
@@ -27,16 +27,16 @@
   "offers": 0,
   "usd_open_market": {
     "code": "USD",
-    "buy": 277.35,
-    "sell": 278.21
+    "buy": 277.45,
+    "sell": 278.22
   },
   "kmi30": {
     "name": "KMI30",
-    "value": 246501.55,
-    "change": 1537.35,
-    "change_pct": 0.63
+    "value": 247722.36,
+    "change": 1220.81,
+    "change_pct": 0.5
   },
-  "stories": 22,
+  "stories": 23,
   "sources_ok": 25,
   "sources_failed": []
 }
