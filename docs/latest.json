@@ -1,23 +1,23 @@
 {
-  "date": "Friday, 1 January 2027",
+  "date": "Saturday, 2 January 2027",
   "top": [
     {
-      "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
-      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
       "grade": "B",
-      "source": "Ars Technica (AI)"
+      "source": "The Verge (AI)"
     },
     {
-      "title": "AI is coming up with math that even experts find strange",
-      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "title": "How to regain control of your feed if you\u2019re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
       "grade": "B",
       "source": "TechCrunch (AI)"
     },
     {
-      "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
-      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "grade": "B",
-      "source": "TechCrunch (AI)"
+      "source": "The Verge (AI)"
     }
   ],
   "pricing_confirmed": 0,
